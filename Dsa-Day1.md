@@ -17,12 +17,11 @@ def largest( arr, n):
     m=max(arr)
     return m
 
-**4.Find minimum and maximum element in an ar**ray:
+**4.Find minimum and maximum element in an array:
 
 def getMinMax( a, n):
     m=min(a)
     p=max(a)
-    
     return(min(a),max(a))
 
 ***
