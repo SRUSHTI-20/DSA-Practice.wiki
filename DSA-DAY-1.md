@@ -1,0 +1,1 @@
+First I am going to start doing **ARRAYS**,and will solve basic ,easy problems first and then will move for medium and hard problems.
